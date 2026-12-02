@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="ART AND DESIGN banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#7C2D12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#FACC15" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#FB7185" opacity="0.12"/>
+  <path d="M760 285 C850 90 960 330 1040 95" fill="none" stroke="#FB7185" stroke-width="34" stroke-linecap="round"/><path d="M790 310 C900 150 980 300 1090 150" fill="none" stroke="#FACC15" stroke-width="18" stroke-linecap="round"/><circle cx="1055" cy="82" r="24" fill="#FACC15"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#FB7185">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-1" fill="#FFFFFF">ART AND DESIGN</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">A real canvas for bold ideas.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#FACC15">Every stroke stays yours.</text>
+  <rect x="64" y="282" width="125" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="126.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Drawing</text><rect x="203" y="282" width="112" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="259.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Layers</text><rect x="329" y="282" width="164" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="411.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Creativity</text>
+</svg>

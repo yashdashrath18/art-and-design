@@ -1,4 +1,6 @@
-# Art and Design — A real drawing canvas
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Art And Design banner" width="100%">
+</p>
 
 Art and Design is a real drawing app prototype with a proper canvas: smoothed strokes whose width responds to pressure and speed, zoom and pan from 50 to 300 percent, and autosave with a Saving and Saved state.
 
