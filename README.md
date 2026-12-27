@@ -19,6 +19,16 @@ Art and Design is a real drawing app prototype with a proper canvas: smoothed st
 
 Working prototype, built November 2026.
 
+## Dev log
+
+### 27 December 2026: brush and undo hardening
+
+Brush/undo hardening from the 26 Dec audit, fixed locally and posted today. Corrupt saves are now backed up before any seed overwrite, and saved artworks are sanitized on load (bad elements dropped, missing layers/settings defaulted, values clamped). Drawing on a hidden active layer is blocked with a clear message, and hiding the active layer switches to a visible one. Touch-cancel clears the preview, and starting a pinch commits the in-progress stroke instead of discarding it. Single-tap dots now render, and zero-size shapes are skipped.
+
+Privacy and trust check, same day: no analytics, ads or tracking SDK and no network calls found in the app code or dependencies, artworks and settings are stored on the device only, and the one Android permission declared is READ_MEDIA_IMAGES for a reference photo you pick, with copy stating it stays on this device. Deleted artworks sit in Trash for 30 days with restore, permanent delete and Empty Trash, and Reset All Data requires typing RESET. Refund, cookie, unsubscribe and account-deletion items are not applicable: no payment, no web tracking, no marketing email and no account.
+
+Local logic tests 12/12 pass, including 2 new sanitize and tap-dot tests, re-verified today. Phone test still pending, no on-device claim. Five lower-ranked audit items remain open, including canvas re-render performance on many strokes.
+
 ## Showcase only
 
 This repository is a showcase. It contains no source code and no build files, and nothing here is open source. The screenshot(s) above are showcase images only. See NOTICE.md.
